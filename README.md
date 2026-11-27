@@ -1,14 +1,3 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi!%20I'm%20araaki!&fontSize=50&animation=twinkling&fontAlignY=35"/>
-</p>
-
-# 👋 こんにちは! araaki です!
-
-## 👨‍💻 araaki について
-私は現在大学生で、趣味でフロントエンドを中心にWebアプリの開発をしています。また、新しい領域(サイバーや認知領域)における安全保障に関心があります。個人的な活動としてOSINTを行っています。
-
-## 🛠 スキルセット
-
 ### プログラミング言語
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/>
@@ -39,25 +28,4 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40"/>
-</p>
-
-## 🌱 興味がある分野
-- 💻 フロントエンド開発
-  - Webアプリ開発
-- 🔍 OSINT（オープンソースインテリジェンス）
-  - オープンソースを活用した情報収集・分析
-- 🛡️ 情報と安全保障
-  - サイバーセキュリティ
-  - 情報セキュリティ
-
-## 📫 連絡先
-<p align="center">
-  <a href="https://github.com/araaki12345">
-    <img src="https://img.shields.io/badge/-araaki12345-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<!-- プロフィールフッター画像を追加 -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </p>
